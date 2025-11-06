@@ -1,0 +1,221 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+}
+.social-media1,
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #333;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.logo img {
+    max-width: 100px;
+    height: auto;
+    display: block;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    margin-left: 140px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+}
+
+.navbar ul li a:hover {
+    background-color: #008080;
+    border-radius: 6px;
+}
+
+.navbar ul li a.active {
+    background-color: #005f5f;
+    color: white;
+    border-radius: 5px;
+}
+
+.container {
+    flex: 1;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    margin-top: 80px;
+    padding: 20px;
+}
+
+.contact-form {
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    border-radius: 8px;
+}
+
+.contact-form h1 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    padding: 10px;
+    font-size: 20px;
+    color: #fff;
+    background-color: #005f5f;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.contact-form button:hover {
+    background-color: #008080;
+}
+
+.find {
+    color: white;
+    padding: 20px;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.contact-details {
+    background-color: #444;
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    border-top: 1px solid #555; /* subtle top border to separate footer */
+}
+
+/* Center and constrain the footer content for better readability */
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Optional tagline styling */
+.tagline {
+    margin: 10px 0;
+    font-style: italic;
+}
+
+/* Footer links styling */
+.footer-links {
+    list-style: none;
+    display: inline-flex; /* horizontal list */
+    gap: 15px;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.footer-links li {
+    /* no additional list styling needed here */
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    color: #008080; /* highlight color on hover */
+}
+
+/* Keep your social icon hover effect consistent */
+.icon {
+    font-size: 24px;
+    color: white;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    color: teal;
+}
+
+
+.social-media1, .social-media {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.icon {
+    font-size: 24px;
+    color: white;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    color: teal;
+}

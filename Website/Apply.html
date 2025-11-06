@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Apply</title>
+    <link rel="stylesheet" href="apply.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/home.png" alt="Hot Beans Web Logo">
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="Home.html" target="_blank">Home</a></li>
+                <li><a href="About.html" target="_blank">About Us</a></li>
+                <li><a href="Employees.html" target="_blank">Employees</a></li>
+                <li><a href="Apply.html" class="active">Apply</a></li>
+                <li><a href="Contact.html" target="_blank">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="social-media1">
+            <a href="https://facebook.com" target="_blank" class="icon facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="icon twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="icon instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="icon linkedin">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+        </div>
+    </header>
+
+    <div class="jobs">
+        <h1>JOB VACANCIES</h1>
+    </div>
+
+    <div class="boxes">
+        <p style="color:teal; font-weight: bolder;">Junior Web Developer</p>
+        <p>
+            We are seeking enthusiastic entry-level developers to join our team. If you have a foundational understanding of web development and a passion for learning, 
+            this is the perfect starting point for your career!
+            <br><br>
+            Qualifications: Basic knowledge of web development languages like HTML, CSS, and JavaScript. Familiarity with version control (e.g., Git) and basic debugging skills.
+        </p>
+        <a href="#" class="apply-btn" onclick="openForm('Junior Web')">Apply</a>
+    </div>
+
+    <div class="boxes">
+        <p style="color:teal; font-weight: bolder;">Front End Developer</p>
+        <p>
+            We Are Seeking:
+            A creative Front-End Developer to craft beautiful and user-friendly web interfaces. Perfect for individuals who have completed training in front-end technologies and have a keen eye for design.
+            <br><br>
+            Required Qualifications: Expertise in HTML, CSS, and JavaScript. Familiarity with frameworks like React or Angular. Understanding of responsive and cross-browser design. Experience with design tools like Figma or Adobe XD is a plus.
+        </p>
+        <a href="#" class="apply-btn" onclick="openForm('Front-end')">Apply</a>
+    </div>
+
+    <div class="boxes">
+        <p style="color:teal; font-weight: bolder;">Back End Developer</p>
+        <p>
+            We Are Seeking:
+            A passionate Junior Web Developer to join our growing team. If you have recently completed a web development course and are eager to put your skills to work, we would love to hear from you!
+            <br><br>
+            Required Qualifications:
+            Proficiency in HTML, CSS, and JavaScript. Knowledge of responsive design principles. Basic experience with version control tools like Git. A strong willingness to learn and grow with the team.
+        </p>
+        <a href="#" class="apply-btn" onclick="openForm('back-end')">Apply</a>
+    </div>
+
+    
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="apply-form" id="applyForm">
+            <form action="#" method="POST">
+                <h2>Job Application</h2>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+                <label for="job">Applying for:</label>
+                <input type="text" id="job" name="job" required><br>
+                <label for="message">Why are you applying?</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br>
+                <button type="submit">Submit</button>
+                <button type="button" onclick="closeForm()">Cancel</button>
+            </form>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="courses">
+        <h1>COURSES AVAILABLE</h1>
+    </div>
+    <div class="rows">
+        <div class="boxs">
+            <div class="info">
+                <h2>Full-Stack Web Development Bootcamp</h2>
+                <p>
+                    What You'll Learn:
+                    Front-end development: HTML, CSS, JavaScript, React.
+                    Back-end development: Node.js, Express, MongoDB.
+                    Version control using Git and GitHub.
+                    Building and deploying full-stack web applications.
+                    <br><br>
+                    Duration: 12-16 weeks (intensive).<br>
+                    Ideal For: Beginners and those looking for comprehensive training in both front-end and back-end development.
+                </p>
+                <a href="https://shorturl.at/NxqNs" target="_blank">Start now</a>
+            </div>
+        </div>
+        <div class="boxs">
+            <div class="info">
+                <h2>Front-End Development with React</h2>
+                <p>
+                    What You'll Learn:
+                    Core front-end technologies: HTML, CSS, JavaScript.
+                    Advanced UI development with React and Redux.
+                    Responsive design and accessibility best practices.
+                    Testing and debugging web interfaces.
+                    <br><br>
+                    Duration: 6-8 weeks.<br>
+                    Ideal For: Those focused on creating user-facing applications.
+                </p>
+            </div>
+            <br><br>
+            <a href="https://shorturl.at/eChrJ" target="_blank">Upskill</a>
+        </div>
+        <div class="boxs">
+            <div class="info">
+                <h2>Back-End Development with Node.js</h2>
+                <p>
+                    What You'll Learn:
+                    Building server-side applications with Node.js and Express.
+                    Working with databases: MongoDB, PostgreSQL.
+                    RESTful APIs and authentication techniques.
+                    Deployment strategies using platforms like Heroku or AWS.
+                    <br><br>
+                    Duration: 8-10 weeks.<br>
+                    Ideal For: Developers who want to specialize in back-end technologies.
+                </p>
+                <a href="https://shorturl.at/64M4I" target="_blank">Improve</a>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <footer>
+        <div class="footer-content">
+            <div class="social-media">
+                <a href="https://facebook.com" target="_blank" class="icon facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" class="icon twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="icon instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="icon linkedin">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <p class="tagline">Brewed with passion by Hot Beans Web</p>
+            <ul class="footer-links">
+                <li><a href="#privacy">Privacy Policy</a></li>
+                <li><a href="#terms">Terms of Service</a></li>
+            </ul>
+            <p class="copyright">
+                <b>© 2025 Hot Beans Web. All rights reserved.</b>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function openForm(jobType) {
+            document.getElementById("applyForm").style.display = "block";
+            document.getElementById("modalOverlay").style.display = "block";
+            document.getElementById("job").value = jobType.charAt(0).toUpperCase() + jobType.slice(1) + " Developer";
+        }
+
+        function closeForm() {
+            document.getElementById("applyForm").style.display = "none";
+            document.getElementById("modalOverlay").style.display = "none";
+        }
+
+        // Close the modal if clicking outside the form
+        document.getElementById("modalOverlay").addEventListener("click", function(event) {
+            if (event.target === this) {
+                closeForm();
+            }
+        });
+    </script>
+</body>
+</html>
